@@ -67,7 +67,3 @@ As a user, I want to feel safe sharing my thoughts and wishes in this app.
 - Reminders for "want to do" posts (revisit after 30 days)
 - Wrapped
 - Mobile app / share from phone
-
----
-
-Am păstrat ideile tale și le-am făcut verificabile. Povestea despre revenire a mers la „Not in v1”, ca reminder. Uită-te mai ales la criteriile de la US2 și US4: dacă ceva nu corespunde cu ce îți imaginezi, schimbă-l acum, e mult mai ieftin decât în cod.
